@@ -3,7 +3,7 @@
 ## Masalah
 Gangguan pada genset yang terlambat diketahui dapat membuat listrik cadangan gagal saat dibutuhkan.
 
-## Tujua
+## Tujuan
 Mengenali 6 kondisi dari sinyal getaran: NORMAL, AIR_FILTER, CARBURATOR, IGN_COIL, OIL, SPARK_PLUG.
 
 ## Data
